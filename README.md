@@ -7,7 +7,7 @@ It showcases **Configuration as Code (CaC)** approach with **Source of Truth (So
 - **Declarative configuration** with Ansible **Network Resource modules**
 - **Template-based configuration** with Ansible **Config modules** 
 
-With CaC approach the best practice is to implement paradigm shift where we are switching to configuring network from SoT (this repository) instead of implementing changes directly on devices. Configuration is then automatically implemented on network devices using Ansible.
+With CaC approach we are switching to configuring network from SoT (this repository) instead of implementing changes directly on devices. Configuration is then automatically implemented on network devices using Ansible.
 
 ## Network Topology
 The following lab environment was created with Containerlab:
